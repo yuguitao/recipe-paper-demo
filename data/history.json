@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-30T02:03:38+08:00",
+  "generatedAt": "2026-11-30T16:48:54+08:00",
   "retentionDays": 30,
   "observations": [
     {
@@ -688338,7 +688338,7 @@
     {
       "sourceId": "meishichina_current",
       "capturedDate": "2026-11-30",
-      "fetchedAt": "2026-11-30T02:03:38+08:00",
+      "fetchedAt": "2026-11-30T16:48:54+08:00",
       "periodDateKnown": false,
       "window": {
         "type": "platform_current",
@@ -688365,7 +688365,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "排骨",
             "山楂",
@@ -688402,7 +688402,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "饼皮预拌粉",
             "开水",
@@ -688433,7 +688433,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "纯牛奶",
             "淡奶油",
@@ -688464,7 +688464,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "高筋面粉",
             "熟南瓜泥",
@@ -688496,7 +688496,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "抹茶粉",
             "乳化黄油",
@@ -688529,7 +688529,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "中筋面粉",
             "转化糖浆",
@@ -688563,7 +688563,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "奥利奥饼干碎",
             "黄油(融化好的)",
@@ -688597,7 +688597,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "低筋面粉",
             "杏仁粉",
@@ -688630,7 +688630,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "鸡蛋液",
             "糖",
@@ -688665,7 +688665,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "ingredients": [
             "红豆",
             "红枣",
@@ -694444,7 +694444,7 @@
     {
       "sourceId": "meishichina_current",
       "capturedDate": "2026-11-30",
-      "fetchedAt": "2026-11-30T02:03:38+08:00",
+      "fetchedAt": "2026-11-30T16:48:54+08:00",
       "signals": [
         {
           "id": "meishichina_current:ingredient:milk",
@@ -694472,7 +694472,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -694502,7 +694502,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -694531,7 +694531,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -694560,7 +694560,7 @@
           "observedDate": null,
           "capturedDate": "2026-11-30",
           "periodDateKnown": false,
-          "fetchedAt": "2026-11-30T02:03:38+08:00",
+          "fetchedAt": "2026-11-30T16:48:54+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -695468,6 +695468,22 @@
     },
     {
       "at": "2026-11-30T02:03:38+08:00",
+      "status": "partial",
+      "contentVersion": "698f542d4ec3a159",
+      "sourceStatuses": {
+        "baidu_index_reference": "reference_only",
+        "douguo_reference": "unavailable",
+        "douyin_index_reference": "reference_only",
+        "google_trends_reference": "authorization_required",
+        "meishichina_current": "ok",
+        "moa-wholesale-daily": "authorization_required",
+        "mofcom-daily-market": "stale",
+        "wikimedia_pageviews_reference": "reference_only",
+        "xiachufang_weekly": "stale"
+      }
+    },
+    {
+      "at": "2026-11-30T16:48:54+08:00",
       "status": "partial",
       "contentVersion": "698f542d4ec3a159",
       "sourceStatuses": {
