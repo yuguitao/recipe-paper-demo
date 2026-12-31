@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T01:12:35+08:00",
+  "generatedAt": "2026-12-31T15:00:29+08:00",
   "retentionDays": 30,
   "observations": [],
   "recipeSnapshots": [
@@ -9830,7 +9830,7 @@
     {
       "sourceId": "meishichina_current",
       "capturedDate": "2026-12-31",
-      "fetchedAt": "2026-12-31T01:12:35+08:00",
+      "fetchedAt": "2026-12-31T15:00:29+08:00",
       "periodDateKnown": false,
       "window": {
         "type": "platform_current",
@@ -9857,7 +9857,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "排骨",
             "山楂",
@@ -9873,7 +9873,7 @@
             "料酒"
           ],
           "isSynthetic": false,
-          "collectionCount": 129,
+          "collectionCount": 133,
           "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
         },
         {
@@ -9894,7 +9894,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "土豆",
             "蒜",
@@ -9904,7 +9904,7 @@
             "老抽"
           ],
           "isSynthetic": false,
-          "collectionCount": 83,
+          "collectionCount": 90,
           "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
         },
         {
@@ -9925,7 +9925,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "低筋面粉",
             "杏仁粉",
@@ -9958,7 +9958,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "奶油奶酪",
             "牛奶",
@@ -9970,7 +9970,7 @@
             "柠檬汁"
           ],
           "isSynthetic": false,
-          "collectionCount": 46,
+          "collectionCount": 51,
           "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
         },
         {
@@ -9991,7 +9991,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "面粉",
             "韭菜",
@@ -10022,7 +10022,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "高筋面粉",
             "糖",
@@ -10056,7 +10056,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "黄油",
             "糖粉",
@@ -10072,11 +10072,11 @@
           "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
         },
         {
-          "id": "meishichina_current:668160",
+          "id": "meishichina_current:668156",
           "sourceId": "meishichina_current",
-          "recipeId": "668160",
-          "title": "杂味鸡爪",
-          "sourceUrl": "https://home.meishichina.com/recipe-668160.html",
+          "recipeId": "668156",
+          "title": "丰巢蛋糕",
+          "sourceUrl": "https://home.meishichina.com/recipe-668156.html",
           "listingUrl": "https://home.meishichina.com/show-top-type-recipe.html",
           "rank": 8,
           "rankMeaning": "此榜单首页的展示顺位；平台排序公式未披露，不等于作品数或收藏数排序",
@@ -10089,7 +10089,40 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
+          "ingredients": [
+            "中筋面粉",
+            "鸡蛋",
+            "小苏打",
+            "炼乳",
+            "蜂蜜",
+            "糖",
+            "玉米油",
+            "水"
+          ],
+          "isSynthetic": false,
+          "collectionCount": 35,
+          "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
+        },
+        {
+          "id": "meishichina_current:668160",
+          "sourceId": "meishichina_current",
+          "recipeId": "668160",
+          "title": "杂味鸡爪",
+          "sourceUrl": "https://home.meishichina.com/recipe-668160.html",
+          "listingUrl": "https://home.meishichina.com/show-top-type-recipe.html",
+          "rank": 9,
+          "rankMeaning": "此榜单首页的展示顺位；平台排序公式未披露，不等于作品数或收藏数排序",
+          "window": {
+            "type": "platform_current",
+            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
+            "start": null,
+            "end": null
+          },
+          "observedDate": null,
+          "capturedDate": "2026-12-31",
+          "periodDateKnown": false,
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
             "鸡爪",
             "姜片",
@@ -10106,39 +10139,6 @@
           "title": "酒酿馒头",
           "sourceUrl": "https://home.meishichina.com/recipe-667993.html",
           "listingUrl": "https://home.meishichina.com/show-top-type-recipe.html",
-          "rank": 9,
-          "rankMeaning": "此榜单首页的展示顺位；平台排序公式未披露，不等于作品数或收藏数排序",
-          "window": {
-            "type": "platform_current",
-            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
-            "start": null,
-            "end": null
-          },
-          "observedDate": null,
-          "capturedDate": "2026-12-31",
-          "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
-          "ingredients": [
-            "自制甜酒酿",
-            "水",
-            "面粉",
-            "面粉",
-            "白糖",
-            "酵母",
-            "猪油",
-            "水"
-          ],
-          "isSynthetic": false,
-          "collectionCount": 35,
-          "collectionCountMeaning": "来源页面展示的收藏人数；累计范围未披露，不解读为本周新增收藏"
-        },
-        {
-          "id": "meishichina_current:668152",
-          "sourceId": "meishichina_current",
-          "recipeId": "668152",
-          "title": "香辣虾",
-          "sourceUrl": "https://home.meishichina.com/recipe-668152.html",
-          "listingUrl": "https://home.meishichina.com/show-top-type-recipe.html",
           "rank": 10,
           "rankMeaning": "此榜单首页的展示顺位；平台排序公式未披露，不等于作品数或收藏数排序",
           "window": {
@@ -10150,17 +10150,16 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "ingredients": [
-            "虾",
-            "洋葱",
-            "芹菜",
-            "蒜苗",
-            "老干妈豆豉油辣椒",
-            "生抽",
-            "火锅底料",
-            "姜",
-            "葱"
+            "自制甜酒酿",
+            "水",
+            "面粉",
+            "面粉",
+            "白糖",
+            "酵母",
+            "猪油",
+            "水"
           ],
           "isSynthetic": false,
           "collectionCount": 35,
@@ -14810,39 +14809,8 @@
     {
       "sourceId": "meishichina_current",
       "capturedDate": "2026-12-31",
-      "fetchedAt": "2026-12-31T01:12:35+08:00",
+      "fetchedAt": "2026-12-31T15:00:29+08:00",
       "signals": [
-        {
-          "id": "meishichina_current:ingredient:scallion",
-          "sourceId": "meishichina_current",
-          "sourceUrl": "https://home.meishichina.com/show-top-type-recipe.html",
-          "ingredientId": "scallion",
-          "name": "葱",
-          "metric": "ranked_recipe_ingredient_mentions",
-          "value": 3,
-          "unit": "recipes",
-          "sampleSize": 10,
-          "sharePct": 30.0,
-          "sourceRecipeIds": [
-            "meishichina_current:668111",
-            "meishichina_current:668418",
-            "meishichina_current:668152"
-          ],
-          "window": {
-            "type": "platform_current",
-            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
-            "start": null,
-            "end": null
-          },
-          "observedDate": null,
-          "capturedDate": "2026-12-31",
-          "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
-          "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
-          "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
-          "isDerived": true,
-          "isSynthetic": false
-        },
         {
           "id": "meishichina_current:ingredient:egg",
           "sourceId": "meishichina_current",
@@ -14850,13 +14818,14 @@
           "ingredientId": "egg",
           "name": "鸡蛋",
           "metric": "ranked_recipe_ingredient_mentions",
-          "value": 2,
+          "value": 3,
           "unit": "recipes",
           "sampleSize": 10,
-          "sharePct": 20.0,
+          "sharePct": 30.0,
           "sourceRecipeIds": [
             "meishichina_current:668057",
-            "meishichina_current:668516"
+            "meishichina_current:668516",
+            "meishichina_current:668156"
           ],
           "window": {
             "type": "platform_current",
@@ -14867,7 +14836,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -14897,7 +14866,37 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
+          "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
+          "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
+          "isDerived": true,
+          "isSynthetic": false
+        },
+        {
+          "id": "meishichina_current:ingredient:scallion",
+          "sourceId": "meishichina_current",
+          "sourceUrl": "https://home.meishichina.com/show-top-type-recipe.html",
+          "ingredientId": "scallion",
+          "name": "葱",
+          "metric": "ranked_recipe_ingredient_mentions",
+          "value": 2,
+          "unit": "recipes",
+          "sampleSize": 10,
+          "sharePct": 20.0,
+          "sourceRecipeIds": [
+            "meishichina_current:668111",
+            "meishichina_current:668418"
+          ],
+          "window": {
+            "type": "platform_current",
+            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
+            "start": null,
+            "end": null
+          },
+          "observedDate": null,
+          "capturedDate": "2026-12-31",
+          "periodDateKnown": false,
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -14926,36 +14925,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
-          "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
-          "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
-          "isDerived": true,
-          "isSynthetic": false
-        },
-        {
-          "id": "meishichina_current:ingredient:onion",
-          "sourceId": "meishichina_current",
-          "sourceUrl": "https://home.meishichina.com/show-top-type-recipe.html",
-          "ingredientId": "onion",
-          "name": "洋葱",
-          "metric": "ranked_recipe_ingredient_mentions",
-          "value": 1,
-          "unit": "recipes",
-          "sampleSize": 10,
-          "sharePct": 10.0,
-          "sourceRecipeIds": [
-            "meishichina_current:668152"
-          ],
-          "window": {
-            "type": "platform_current",
-            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
-            "start": null,
-            "end": null
-          },
-          "observedDate": null,
-          "capturedDate": "2026-12-31",
-          "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -14984,7 +14954,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -15013,36 +14983,7 @@
           "observedDate": null,
           "capturedDate": "2026-12-31",
           "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
-          "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
-          "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
-          "isDerived": true,
-          "isSynthetic": false
-        },
-        {
-          "id": "meishichina_current:ingredient:shrimp",
-          "sourceId": "meishichina_current",
-          "sourceUrl": "https://home.meishichina.com/show-top-type-recipe.html",
-          "ingredientId": "shrimp",
-          "name": "虾（含虾仁）",
-          "metric": "ranked_recipe_ingredient_mentions",
-          "value": 1,
-          "unit": "recipes",
-          "sampleSize": 10,
-          "sharePct": 10.0,
-          "sourceRecipeIds": [
-            "meishichina_current:668152"
-          ],
-          "window": {
-            "type": "platform_current",
-            "label": "平台标注：当季最热；未公布具体周期及起讫日期",
-            "start": null,
-            "end": null
-          },
-          "observedDate": null,
-          "capturedDate": "2026-12-31",
-          "periodDateKnown": false,
-          "fetchedAt": "2026-12-31T01:12:35+08:00",
+          "fetchedAt": "2026-12-31T15:00:29+08:00",
           "method": "从来源榜单首页公开食材字段按显式同义词表匹配，每道菜对同一食材最多计一次；分母为该来源本次首页菜谱数。两平台分别计算，未按作品数或收藏数加权。",
           "coverage": "仅为所采榜单首页样本的食材出现频率；不代表全国、地区、全网、搜索量或销量热度",
           "isDerived": true,
@@ -15792,6 +15733,22 @@
       "at": "2026-12-31T01:12:35+08:00",
       "status": "partial",
       "contentVersion": "7a6a17b3b437b3ac",
+      "sourceStatuses": {
+        "baidu_index_reference": "reference_only",
+        "douguo_reference": "unavailable",
+        "douyin_index_reference": "reference_only",
+        "google_trends_reference": "authorization_required",
+        "meishichina_current": "ok",
+        "moa-wholesale-daily": "authorization_required",
+        "mofcom-daily-market": "stale",
+        "wikimedia_pageviews_reference": "reference_only",
+        "xiachufang_weekly": "stale"
+      }
+    },
+    {
+      "at": "2026-12-31T15:00:29+08:00",
+      "status": "partial",
+      "contentVersion": "073588a3e067c5b7",
       "sourceStatuses": {
         "baidu_index_reference": "reference_only",
         "douguo_reference": "unavailable",
